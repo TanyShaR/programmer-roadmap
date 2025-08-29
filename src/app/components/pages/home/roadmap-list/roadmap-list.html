@@ -1,0 +1,14 @@
+<mat-stepper orientation="vertical" #stepper>
+  @for (item of data; track item.id) {
+  <mat-step>
+    <ng-template matStepLabel>Step {{ item.position }}: {{ item.title }}</ng-template>
+    <div>
+      {{ item.description }}
+    </div>
+    <div>
+      <a [href]="item.url" target="_blank" matButton>More about this</a>
+      <button matButton matStepperNext>Next step</button>
+    </div>
+  </mat-step>
+  }
+</mat-stepper>

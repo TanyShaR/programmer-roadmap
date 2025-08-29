@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Form } from './form';
+import { RoadmapList } from './roadmap-list';
 
-describe('Form', () => {
-  let component: Form;
-  let fixture: ComponentFixture<Form>;
+describe('RoadmapList', () => {
+  let component: RoadmapList;
+  let fixture: ComponentFixture<RoadmapList>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Form]
+      imports: [RoadmapList]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(Form);
+    fixture = TestBed.createComponent(RoadmapList);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
