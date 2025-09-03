@@ -2,14 +2,21 @@
   <div class="group">
     <mat-form-field class="field">
       <mat-label>Title</mat-label>
-      <input matInput />
+      <input [(ngModel)]="title" matInput />
+    </mat-form-field>
+  </div>
+
+  <div class="group">
+    <mat-form-field class="field">
+      <mat-label>Step number</mat-label>
+      <input matInput type="number" [(ngModel)]="position" />
     </mat-form-field>
   </div>
 
   <div class="group">
     <mat-form-field appearance="fill" class="field">
       <mat-label>Link</mat-label>
-      <input matInput placeholder="URL" />
+      <input matInput placeholder="URL" [(ngModel)]="url" />
       <mat-icon matSuffix>link</mat-icon>
       <mat-hint>Documentation or article</mat-hint>
     </mat-form-field>
@@ -18,7 +25,12 @@
   <div class="group">
     <mat-form-field class="field">
       <mat-label>Short description</mat-label>
-      <textarea matInput placeholder="All about technology"></textarea>
+      <textarea matInput placeholder="All about technology" [(ngModel)]="description"></textarea>
     </mat-form-field>
   </div>
+
+  <button matFab extended (click)="submitForm()">
+    <mat-icon>add</mat-icon>
+    Add step
+  </button>
 </div>

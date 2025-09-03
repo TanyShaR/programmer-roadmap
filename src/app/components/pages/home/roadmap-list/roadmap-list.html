@@ -8,6 +8,7 @@
     <div>
       <a [href]="item.url" target="_blank" matButton>More about this</a>
       <button matButton matStepperNext>Next step</button>
+      <button matButton (click)="stepRemoved.emit(item.id)">Delete</button>
     </div>
   </mat-step>
   }

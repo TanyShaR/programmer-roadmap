@@ -1,7 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, EventEmitter, inject, Input, Output } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatStepperModule } from '@angular/material/stepper';
-import { roadmapListData } from './roadmap-list.data';
+import { RoadmapItem } from '../../../models/roadmap-item.models';
 @Component({
   selector: 'app-roadmap-list',
   imports: [MatStepperModule, MatButtonModule],
@@ -9,5 +9,9 @@ import { roadmapListData } from './roadmap-list.data';
   styleUrl: './roadmap-list.scss',
 })
 export class RoadmapList {
-  data = roadmapListData;
-}
+  @Input()
+  data: RoadmapItem[] = [];
+
+  @Output()
+  stepRemoved = new EventEmitter<string>();
+  }
